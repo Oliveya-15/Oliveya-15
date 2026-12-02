@@ -17,7 +17,7 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "assets", "stats.svg")
 QUERY = """
 query($login:String!){ user(login:$login){
   followers{totalCount}
-  repositories(ownerAffiliation:OWNER,isFork:false,first:100,privacy:PUBLIC){
+  repositories(affiliations:[OWNER],isFork:false,first:100,privacy:PUBLIC){
     totalCount
     nodes{ stargazerCount languages(first:6,orderBy:{field:SIZE,direction:DESC}){ edges{ size node{ name color } } } }
   }
