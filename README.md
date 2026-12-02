@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://my-portfolio-36yc.onrender.com"><img src="https://img.shields.io/badge/PORTFOLIO-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=07060d&labelColor=0e0d19" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/oliveya-choudhury/"><img src="https://img.shields.io/badge/LINKEDIN-a78bfa?style=for-the-badge&logo=linkedin&logoColor=07060d&labelColor=0e0d19" alt="LinkedIn"/></a>
-  <a href="mailto:choudhuryoliveya15@gmail.com"><img src="https://img.shields.io/badge/EMAIL-f472b6?style=for-the-badge&logo=gmail&logoColor=07060d&labelColor=0e0d19" alt="Email"/></a>
-  <a href="https://drive.google.com/file/d/1Q4iQQiwop1Z3tChfS2kDRLTQZJXn0lhp/view?usp=sharing"><img src="https://img.shields.io/badge/RESUME-38bdf8?style=for-the-badge&logo=readme&logoColor=07060d&labelColor=0e0d19" alt="Resume"/></a>
+  <a href="https://my-portfolio-36yc.onrender.com"><img src="./assets/btn-portfolio.svg" alt="View my portfolio" height="60"/></a>
+  <a href="https://www.linkedin.com/in/oliveya-choudhury/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="60"/></a>
+  <a href="mailto:choudhuryoliveya15@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="60"/></a>
+  <a href="https://drive.google.com/file/d/1Q4iQQiwop1Z3tChfS2kDRLTQZJXn0lhp/view?usp=sharing"><img src="./assets/btn-resume.svg" alt="Resume" height="60"/></a>
 </p>
 
 <br/>
@@ -24,7 +24,7 @@ class Oliveya:
     role     = "MCA Student | Full-Stack Developer | ML Builder"
     learning = ["RAG systems", "Computer vision", "System design"]
     loves    = ["Clean code", "Honest AI", "Shipping on free tiers"]
-    looking  = "An internship where I can grow with a great team"
+    looking  = "Internships, jobs and opportunities with a great team"
 
     def say_hello(self):
         return "Let's talk about a project, an opportunity, or just tech!"
@@ -51,6 +51,11 @@ class Oliveya:
 | **Talkify** | [Open app](https://talkify-v2-0.vercel.app) | [GitHub](https://github.com/Oliveya-15/Talkify-V2.0) |
 
 </div>
+
+<p align="center">
+  <a href="https://github.com/Oliveya-15?tab=repositories"><img src="./assets/btn-repos.svg" alt="See all repositories" height="60"/></a>
+  <a href="https://my-portfolio-36yc.onrender.com"><img src="./assets/btn-more.svg" alt="More projects on my portfolio" height="60"/></a>
+</p>
 
 <br/>
 
@@ -95,10 +100,10 @@ class Oliveya:
 
 <p align="center"><img src="./assets/h-connect.svg" alt="Let's connect" width="100%"/></p>
 
-I'm currently **looking for an internship** where I can learn from a great team and contribute to something meaningful. If you'd like to talk about a project, an opportunity, or just tech, I'd love to hear from you.
+I'm currently open to **internships, entry-level jobs and new opportunities** where I can learn from a great team and contribute to something meaningful. If you'd like to talk about a project, an opportunity, or just tech, I'd love to hear from you.
 
 <p align="center">
-  <a href="mailto:choudhuryoliveya15@gmail.com"><img src="https://img.shields.io/badge/SAY%20HELLO-choudhuryoliveya15%40gmail.com-f472b6?style=for-the-badge&logo=gmail&logoColor=07060d&labelColor=0e0d19" alt="Email me"/></a>
+  <a href="mailto:choudhuryoliveya15@gmail.com"><img src="./assets/btn-hello.svg" alt="Say hello by email" height="60"/></a>
 </p>
 
 <p align="center">
