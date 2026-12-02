@@ -1,6 +1,6 @@
 """Builds assets/stats.svg from your real GitHub data (runs in GitHub Actions).
 
-Uses the built-in GITHUB_TOKEN, so no extra secrets are needed.
+Uses a token passed via GITHUB_TOKEN in the workflow environment.
 Run locally for a layout test with fake numbers:  python scripts/generate_stats.py --mock
 """
 import datetime as dt
@@ -26,13 +26,19 @@ query($login:String!){ user(login:$login){
 
 
 def fetch():
-    token = os.environ["GITHUB_TOKEN"]
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is empty. Check GH_STATS_TOKEN in repository secrets and stats.yml.")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": QUERY, "variables": {"login": LOGIN}}).encode(),
         headers={"Authorization": "bearer " + token, "Content-Type": "application/json"},
     )
-    u = json.load(urllib.request.urlopen(req, timeout=30))["data"]["user"]
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        payload = json.load(resp)
+    if "errors" in payload or "data" not in payload or not payload["data"].get("user"):
+        raise RuntimeError(f"GraphQL failed: {json.dumps(payload)}")
+    u = payload["data"]["user"]
     repos = u["repositories"]["nodes"]
     langs = {}
     for r in repos:
