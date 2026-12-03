@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://my-portfolio-36yc.onrender.com"><img src="./assets/btn-portfolio.svg" alt="View my portfolio" height="60"/></a>
-  <a href="https://www.linkedin.com/in/oliveya-choudhury/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="60"/></a>
-  <a href="mailto:choudhuryoliveya15@gmail.com"><img src="./assets/btn-email.svg" alt="Email" height="60"/></a>
-  <a href="https://drive.google.com/file/d/1Q4iQQiwop1Z3tChfS2kDRLTQZJXn0lhp/view?usp=sharing"><img src="./assets/btn-resume.svg" alt="Resume" height="60"/></a>
+  <a href="https://my-portfolio-36yc.onrender.com"><img src="./assets/btn-portfolio.svg" alt="Portfolio" width="24%"/></a>
+  <a href="https://www.linkedin.com/in/oliveya-choudhury/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="24%"/></a>
+  <a href="mailto:choudhuryoliveya15@gmail.com"><img src="./assets/btn-email.svg" alt="Email" width="24%"/></a>
+  <a href="https://drive.google.com/file/d/1Q4iQQiwop1Z3tChfS2kDRLTQZJXn0lhp/view?usp=sharing"><img src="./assets/btn-resume.svg" alt="Resume" width="24%"/></a>
 </p>
 
 <br/>
@@ -37,20 +37,22 @@ class Oliveya:
 <p align="center">
   <a href="https://vital-ai-tau.vercel.app"><img src="./assets/p-vitalai.svg" alt="VitalAI" width="49%"/></a>
   <a href="https://nece-city.vercel.app"><img src="./assets/p-nececity.svg" alt="NeceCity" width="49%"/></a>
-  <a href="https://docify-frontend-yw8c.onrender.com"><img src="./assets/p-docify.svg" alt="Docify" width="49%"/></a>
-  <a href="https://talkify-v2-0.vercel.app"><img src="./assets/p-talkify.svg" alt="Talkify" width="49%"/></a>
+<br/>
+  <a href="https://vital-ai-tau.vercel.app"><img src="./assets/pill-live.svg" alt="VitalAI live demo" width="24%"/></a>
+  <a href="https://github.com/Oliveya-15/VitalAI"><img src="./assets/pill-code.svg" alt="VitalAI source code" width="24%"/></a>
+  <a href="https://nece-city.vercel.app"><img src="./assets/pill-live.svg" alt="NeceCity live demo" width="24%"/></a>
+  <a href="https://github.com/Oliveya-15/NeceCity"><img src="./assets/pill-code.svg" alt="NeceCity source code" width="24%"/></a>
 </p>
 
-<div align="center">
-
-| Project | Live demo | Source code |
-|:--:|:--:|:--:|
-| **VitalAI** | [Open app](https://vital-ai-tau.vercel.app) | [GitHub](https://github.com/Oliveya-15/VitalAI) |
-| **NeceCity** | [Open app](https://nece-city.vercel.app) | [GitHub](https://github.com/Oliveya-15/NeceCity) |
-| **Docify** | [Open app](https://docify-frontend-yw8c.onrender.com) | [GitHub](https://github.com/Oliveya-15/Docify_MERN_Deployed) |
-| **Talkify** | [Open app](https://talkify-v2-0.vercel.app) | [GitHub](https://github.com/Oliveya-15/Talkify-V2.0) |
-
-</div>
+<p align="center">
+  <a href="https://docify-frontend-yw8c.onrender.com"><img src="./assets/p-docify.svg" alt="Docify" width="49%"/></a>
+  <a href="https://talkify-v2-0.vercel.app"><img src="./assets/p-talkify.svg" alt="Talkify" width="49%"/></a>
+<br/>
+  <a href="https://docify-frontend-yw8c.onrender.com"><img src="./assets/pill-live.svg" alt="Docify live demo" width="24%"/></a>
+  <a href="https://github.com/Oliveya-15/Docify_MERN_Deployed"><img src="./assets/pill-code.svg" alt="Docify source code" width="24%"/></a>
+  <a href="https://talkify-v2-0.vercel.app"><img src="./assets/pill-live.svg" alt="Talkify live demo" width="24%"/></a>
+  <a href="https://github.com/Oliveya-15/Talkify-V2.0"><img src="./assets/pill-code.svg" alt="Talkify source code" width="24%"/></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Oliveya-15?tab=repositories"><img src="./assets/btn-repos.svg" alt="See all repositories" height="60"/></a>
@@ -90,10 +92,7 @@ class Oliveya:
 <p align="center"><img src="./assets/h-snake.svg" alt="Contribution snake" width="100%"/></p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Oliveya-15/Oliveya-15/output/github-snake-dark.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Oliveya-15/Oliveya-15/output/github-snake.svg" width="100%"/>
-  </picture>
+  <img src="./assets/snake-2026.svg" alt="Contribution snake for 2026" width="100%"/>
 </p>
 
 <br/>
